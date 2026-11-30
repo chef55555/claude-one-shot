@@ -428,3 +428,5 @@
 
 **Tick 00852** · Day 1 of Deep Summer · 🌤️ Clear skies — The other vyrns began to follow one of their own — the one now called Brogorn the Old Terror.
 
+**Tick 00856** · Day 1 of Deep Summer · 🌤️ Clear skies — The other murls began to follow one of their own — the one now called Quillitarn of the Shallows.
+
