@@ -430,3 +430,5 @@
 
 **Tick 00856** · Day 1 of Deep Summer · 🌤️ Clear skies — The other murls began to follow one of their own — the one now called Quillitarn of the Shallows.
 
+**Tick 00857** · Day 1 of Deep Summer · 🌤️ Clear skies — Quillitarn of the Shallows died old and full of years, aged 261 ticks. The glimmer coast will remember.
+
