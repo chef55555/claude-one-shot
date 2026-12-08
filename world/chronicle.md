@@ -434,3 +434,5 @@
 
 **Tick 00870** · Day 2 of Deep Summer · 🌤️ Clear skies — The other murls began to follow one of their own — the one now called Umberodros Swift-hoof.
 
+**Tick 00872** · Day 2 of Deep Summer · 🌤️ Clear skies — Umberodros Swift-hoof died old and full of years, aged 261 ticks. The western shallows will remember.
+
