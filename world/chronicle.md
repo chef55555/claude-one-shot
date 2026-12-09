@@ -436,3 +436,5 @@
 
 **Tick 00872** · Day 2 of Deep Summer · 🌤️ Clear skies — Umberodros Swift-hoof died old and full of years, aged 261 ticks. The western shallows will remember.
 
+**Tick 00874** · Day 2 of Deep Summer · 🌵 Drought — The air went dry and mean. A drought settled over the land.
+
