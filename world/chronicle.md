@@ -438,3 +438,5 @@
 
 **Tick 00874** · Day 2 of Deep Summer · 🌵 Drought — The air went dry and mean. A drought settled over the land.
 
+**Tick 00876** · Day 2 of Deep Summer · 🌵 Drought — The other murls began to follow one of their own — the one now called Nimenock the Wanderer.
+
