@@ -440,3 +440,5 @@
 
 **Tick 00876** · Day 2 of Deep Summer · 🌵 Drought — The other murls began to follow one of their own — the one now called Nimenock the Wanderer.
 
+**Tick 00877** · Day 2 of Deep Summer · 🌵 Drought — Nimenock the Wanderer died old and full of years, aged 261 ticks. The glimmer coast will remember.
+
