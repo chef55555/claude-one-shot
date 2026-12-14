@@ -444,3 +444,5 @@
 
 **Tick 00878** · Day 2 of Deep Summer · 🌵 Drought — The other murls began to follow one of their own — the one now called Oririn the Elder.
 
+**Tick 00881** · Day 2 of Deep Summer · 🌵 Drought — Oririn the Elder died old and full of years, aged 261 ticks. The mossy lowlands will remember.
+
