@@ -446,3 +446,5 @@
 
 **Tick 00881** · Day 2 of Deep Summer · 🌵 Drought — Oririn the Elder died old and full of years, aged 261 ticks. The mossy lowlands will remember.
 
+**Tick 00883** · Day 2 of Deep Summer · 🌤️ Clear skies — The sky cleared. Light returned to the lowlands.
+
