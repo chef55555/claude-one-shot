@@ -450,3 +450,5 @@
 
 **Tick 00889** · Day 3 of Deep Summer · 🌤️ Clear skies — Brogorn the Old Terror starved when the moss ran thin. The mossy lowlands will remember.
 
+**Tick 00898** · Day 3 of Deep Summer · 🌤️ Clear skies — The sky cleared. Light returned to the lowlands.
+
