@@ -454,3 +454,5 @@
 
 **Tick 00901** · Day 3 of Deep Summer · 🌤️ Clear skies — Galabrook the Old Terror starved when the moss ran thin. The drowned valley will remember.
 
+**Tick 00903** · Day 3 of Deep Summer · 🌤️ Clear skies — The other murls began to follow one of their own — the one now called Lunithorn Longwhisker.
+
