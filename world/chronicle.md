@@ -456,3 +456,5 @@
 
 **Tick 00903** · Day 3 of Deep Summer · 🌤️ Clear skies — The other murls began to follow one of their own — the one now called Lunithorn Longwhisker.
 
+**Tick 00905** · Day 3 of Deep Summer · 🌤️ Clear skies — Lunithorn Longwhisker died old and full of years, aged 261 ticks. The mossy lowlands will remember.
+
