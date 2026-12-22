@@ -458,3 +458,5 @@
 
 **Tick 00905** · Day 3 of Deep Summer · 🌤️ Clear skies — Lunithorn Longwhisker died old and full of years, aged 261 ticks. The mossy lowlands will remember.
 
+**Tick 00908** · Day 3 of Deep Summer · ⛈️ Storm — A storm rolled in off the water. The murls huddled in the lee of the crags.
+
