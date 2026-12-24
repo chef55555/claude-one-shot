@@ -460,3 +460,5 @@
 
 **Tick 00908** · Day 3 of Deep Summer · ⛈️ Storm — A storm rolled in off the water. The murls huddled in the lee of the crags.
 
+**Tick 00917** · Day 4 of Deep Summer · 🌤️ Clear skies — The sky cleared. Light returned to the lowlands.
+
