@@ -462,3 +462,5 @@
 
 **Tick 00917** · Day 4 of Deep Summer · 🌤️ Clear skies — The sky cleared. Light returned to the lowlands.
 
+**Tick 00918** · Day 4 of Deep Summer · 🌤️ Clear skies — The other murls began to follow one of their own — the one now called Broumoss the Gentle.
+
