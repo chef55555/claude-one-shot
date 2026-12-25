@@ -466,3 +466,5 @@
 
 **Tick 00920** · Day 4 of Deep Summer · 🌤️ Clear skies — The other murls began to follow one of their own — the one now called Venouvane Swift-hoof.
 
+**Tick 00922** · Day 4 of Deep Summer · 🌤️ Clear skies — Broumoss the Gentle fell to a vyrn’s patience. The southern strand will remember.
+
