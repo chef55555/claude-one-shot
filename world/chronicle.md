@@ -468,3 +468,5 @@
 
 **Tick 00922** · Day 4 of Deep Summer · 🌤️ Clear skies — Broumoss the Gentle fell to a vyrn’s patience. The southern strand will remember.
 
+**Tick 00924** · Day 4 of Deep Summer · 🌤️ Clear skies — Venouvane Swift-hoof died old and full of years, aged 261 ticks. The southern strand will remember.
+
