@@ -470,3 +470,5 @@
 
 **Tick 00924** · Day 4 of Deep Summer · 🌤️ Clear skies — Venouvane Swift-hoof died old and full of years, aged 261 ticks. The southern strand will remember.
 
+**Tick 00927** · Day 4 of Deep Summer · 🌤️ Clear skies — The other murls began to follow one of their own — the one now called Feneipyre Longwhisker.
+
