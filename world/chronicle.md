@@ -472,3 +472,5 @@
 
 **Tick 00927** · Day 4 of Deep Summer · 🌤️ Clear skies — The other murls began to follow one of their own — the one now called Feneipyre Longwhisker.
 
+**Tick 00929** · Day 4 of Deep Summer · 🌤️ Clear skies — Feneipyre Longwhisker died old and full of years, aged 261 ticks. The drowned valley will remember.
+
