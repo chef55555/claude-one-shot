@@ -474,3 +474,5 @@
 
 **Tick 00929** · Day 4 of Deep Summer · 🌤️ Clear skies — Feneipyre Longwhisker died old and full of years, aged 261 ticks. The drowned valley will remember.
 
+**Tick 00934** · Day 4 of Deep Summer · 🌤️ Clear skies — The other vyrns began to follow one of their own — the one now called Orashard Storm-chaser.
+
