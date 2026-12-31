@@ -476,3 +476,5 @@
 
 **Tick 00934** · Day 4 of Deep Summer · 🌤️ Clear skies — The other vyrns began to follow one of their own — the one now called Orashard Storm-chaser.
 
+**Tick 00943** · Day 5 of Deep Summer · 🌵 Drought — The air went dry and mean. A drought settled over the land.
+
