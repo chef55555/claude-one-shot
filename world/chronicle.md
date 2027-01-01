@@ -478,3 +478,5 @@
 
 **Tick 00943** · Day 5 of Deep Summer · 🌵 Drought — The air went dry and mean. A drought settled over the land.
 
+**Tick 00946** · Day 5 of Deep Summer · ☔ Rainfall — Clouds gathered and the rain began, drumming softly on the moss.
+
