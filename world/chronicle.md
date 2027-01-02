@@ -480,3 +480,5 @@
 
 **Tick 00946** · Day 5 of Deep Summer · ☔ Rainfall — Clouds gathered and the rain began, drumming softly on the moss.
 
+**Tick 00948** · Day 5 of Deep Summer · ☔ Rainfall — The other murls began to follow one of their own — the one now called Ashebrook the Elder.
+
